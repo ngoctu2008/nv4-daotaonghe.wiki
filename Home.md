@@ -1,15 +1,27 @@
 **### MODUL QUẢN LÝ ĐÀO TẠO NGHỀ CHO LAO ĐỘNG NÔNG THÔN**
+
 **Bảng Danh sách học sinh**
+
 Mã học sinh
+
 Họ tên học sinh
+
 Năm sinh
+
 Giới tính
+
 Dân tộc
+
 Trình độ văn hóa
+
 Nhóm đối tượng
+
 Nguyên quán
+
 Nơi cư trú
+
 Nghề đào tạo
+
 Khóa đào tạo
 Năm đào tạo
 Tốt nghiệp
